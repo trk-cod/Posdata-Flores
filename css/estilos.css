@@ -1,0 +1,610 @@
+/* 1. VARIABLES DE ESTILO */
+
+:root {
+  --rosa-fondo: #fdf1f3;
+  --rosa-suave: #f6d3da;
+  --rosa-medio: #edafbe;
+  --vino: #7a1f3d;
+  --vino-oscuro: #5a1830;
+  --blanco: #ffffff;
+  --texto: #4a2030;
+  --texto-suave: #7d5a66;
+  --fuente-titulos: "Playfair Display", Georgia, serif;
+  --fuente-texto: "Nunito", system-ui, sans-serif;
+  --radio: 16px;
+  --sombra: 0 8px 24px rgba(122, 31, 61, 0.12);
+  --transicion: 0.3s ease;
+}
+
+/* 2. RESET Y BASE DE LA PÁGINA */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: var(--fuente-texto);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--texto);
+  background: var(--rosa-fondo);
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--fuente-titulos);
+  color: var(--vino-oscuro);
+  line-height: 1.2;
+  margin: 0 0 0.5em;
+}
+h1 {
+  font-size: 2rem;
+}
+h2 {
+  font-size: 1.6rem;
+}
+h3 {
+  font-size: 1.2rem;
+}
+a {
+  color: var(--vino);
+}
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+:focus-visible {
+  outline: 3px solid var(--vino);
+  outline-offset: 3px;
+}
+.contenedor {
+  width: min(1100px, 100% - 2rem);
+  margin-inline: auto;
+}
+.seccion {
+  padding: 2.5rem 0;
+}
+.seccion__intro {
+  color: var(--texto-suave);
+  max-width: 60ch;
+}
+.salto {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: var(--vino);
+  color: var(--blanco);
+  padding: 0.75rem 1rem;
+  z-index: 100;
+}
+.salto:focus {
+  left: 0;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* 3. CABECERA Y MENÚ (Flexbox) */
+
+.cabecera {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(253, 241, 243, 0.95);
+  border-bottom: 1px solid var(--rosa-suave);
+}
+.cabecera__interior {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.35rem 0;
+}
+.logo {
+  font-family: var(--fuente-titulos);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--vino);
+  text-decoration: none;
+}
+.cabecera .logo {
+  flex: 0 1 220px;
+  min-width: 0;
+  max-width: 65%;
+}
+.cabecera .logo img {
+  width: 100%;
+}
+.cabecera nav {
+  flex-basis: 100%;
+}
+.menu {
+  display: none;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.menu--abierto {
+  display: flex;
+}
+.menu a {
+  display: block;
+  padding: 0.6rem 1rem;
+  border-radius: 999px;
+  text-decoration: none;
+  color: var(--texto);
+  font-weight: 600;
+}
+.menu a:hover,
+.menu a[aria-current="page"] {
+  background: var(--vino);
+  color: var(--blanco);
+}
+.menu-boton {
+  background: none;
+  border: 2px solid var(--vino);
+  border-radius: 8px;
+  padding: 0.7rem 0.6rem;
+  cursor: pointer;
+}
+.menu-boton__barras,
+.menu-boton__barras::before,
+.menu-boton__barras::after {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--vino);
+  content: "";
+}
+.menu-boton__barras {
+  position: relative;
+}
+.menu-boton__barras::before {
+  position: absolute;
+  top: -7px;
+}
+.menu-boton__barras::after {
+  position: absolute;
+  top: 7px;
+}
+
+/* 4. BOTONES DE ACCIÓN */
+
+.boton {
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  border: 2px solid var(--vino);
+  border-radius: 999px;
+  background: var(--vino);
+  color: var(--blanco);
+  font: 600 1rem var(--fuente-texto);
+  text-decoration: none;
+  cursor: pointer;
+}
+.boton:hover {
+  background: var(--vino-oscuro);
+  border-color: var(--vino-oscuro);
+}
+.boton--claro {
+  background: transparent;
+  color: var(--vino);
+}
+.boton--claro:hover {
+  background: var(--rosa-suave);
+  color: var(--vino-oscuro);
+}
+
+/* 5. HERO (portada tipo editorial) */
+
+.hero {
+  padding: 2rem 0 3rem;
+}
+.hero__interior {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+.etiqueta {
+  display: inline-block;
+  margin: 0 0 0.75rem;
+  padding: 0.25rem 0.9rem;
+  border-radius: 999px;
+  background: var(--rosa-suave);
+  color: var(--vino);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.hero__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+.hero__foto {
+  position: relative;
+  margin: 0;
+}
+.hero__foto img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 28px;
+  box-shadow: var(--sombra);
+}
+.chip-flotante {
+  position: absolute;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  background: var(--blanco);
+  color: var(--vino-oscuro);
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: var(--sombra);
+}
+.chip-flotante--1 {
+  left: 0.75rem;
+  bottom: 1rem;
+}
+.chip-flotante--2 {
+  right: 0.75rem;
+  top: 1rem;
+}
+
+/*  6. OCASIONES Y TARJETAS (Grid) */
+
+.ocasiones__lista {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+.tarjeta-ocasion {
+  display: block;
+  padding: 1.1rem;
+  border-bottom: 4px solid var(--rosa-medio);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  color: var(--vino-oscuro);
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: var(--sombra);
+}
+.tarjetas {
+  display: grid;
+  gap: 1rem;
+}
+.tarjeta {
+  padding: 1.5rem;
+  border-radius: var(--radio);
+  background: var(--blanco);
+  box-shadow: var(--sombra);
+}
+.llamado {
+  padding: 2rem 1.5rem;
+  border-radius: 28px;
+  background: var(--vino);
+  color: var(--rosa-fondo);
+  text-align: center;
+}
+.llamado h2 {
+  color: var(--rosa-fondo);
+}
+.llamado .boton {
+  background: var(--rosa-fondo);
+  border-color: var(--rosa-fondo);
+  color: var(--vino);
+}
+/* ===== 7. PIE DE PÁGINA ===== */
+.pie {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  background: var(--vino-oscuro);
+  color: var(--rosa-fondo);
+}
+.pie a {
+  color: var(--rosa-suave);
+}
+.pie__titulo {
+  font-size: 1.1rem;
+  color: var(--rosa-fondo);
+}
+.pie__interior {
+  display: grid;
+  gap: 1.5rem;
+}
+.pie address {
+  font-style: normal;
+}
+.pie__copy {
+  margin: 1.5rem 0 0;
+  padding: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* 8. AJUSTES PARA TABLET */
+
+@media (min-width: 768px) {
+  h1 {
+    font-size: 2.8rem;
+  }
+  .menu-boton {
+    display: none;
+  }
+  .cabecera__interior {
+    flex-wrap: nowrap;
+  }
+  .cabecera nav {
+    flex: 0 0 auto;
+    margin-left: auto;
+  }
+  .menu {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+  }
+  .hero__interior {
+    grid-template-columns: 1fr 1.1fr;
+  }
+  .ocasiones__lista {
+    grid-template-columns: repeat(5, 1fr);
+  }
+  .tarjetas {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .pie__interior {
+    grid-template-columns: 2fr 1fr 1.5fr;
+  }
+}
+
+/* Portada: foto de fondo y texto superpuesto */
+.pagina-inicio .hero {
+  padding: 0;
+}
+
+.pagina-inicio .hero__interior {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  min-height: clamp(28rem, 48vw, 39rem);
+  width: 100%;
+  margin: 0;
+  padding: clamp(3rem, 7vw, 6rem) max(1rem, calc((100% - 1100px) / 2));
+  overflow: hidden;
+  background: var(--vino-oscuro);
+  color: var(--blanco);
+}
+
+.pagina-inicio .hero__foto {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  margin: 0;
+}
+
+.pagina-inicio .hero__foto img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.pagina-inicio .hero__interior::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    rgba(43, 14, 25, 0.94) 0%,
+    rgba(43, 14, 25, 0.84) 39%,
+    rgba(43, 14, 25, 0.26) 76%,
+    rgba(43, 14, 25, 0.08) 100%
+  );
+}
+
+.pagina-inicio .hero h1 {
+  max-width: 15ch;
+  color: var(--blanco);
+  font-size: clamp(2.1rem, 5vw, 4rem);
+}
+
+.pagina-inicio .hero__interior p:not(.etiqueta) {
+  max-width: 48ch;
+  color: var(--blanco);
+}
+
+.pagina-inicio .hero .etiqueta,
+.pagina-inicio .hero .chip-flotante {
+  display: none;
+}
+
+.pagina-inicio .hero__acciones .boton {
+  border-color: #fff;
+  background: #fff;
+  color: var(--vino-oscuro);
+  text-decoration: none;
+}
+
+.pagina-inicio .hero__acciones .boton--claro {
+  background: transparent;
+  color: #fff;
+}
+
+.pagina-inicio .hero__acciones .boton:hover {
+  border-color: var(--rosa-suave);
+  background: var(--rosa-suave);
+  color: var(--vino-oscuro);
+}
+
+/* Tarjetas de Inicio */
+.pagina-inicio .tarjeta {
+  border: 1px solid var(--rosa-suave);
+  background: var(--blanco);
+  box-shadow: 0 8px 20px rgba(122, 31, 61, 0.07);
+}
+
+/* Ocasiones y contacto en Inicio */
+.pagina-inicio .ocasiones__lista {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-top: 1.5rem;
+}
+
+.pagina-inicio .tarjeta-ocasion {
+  padding: 0.55rem 1.35rem;
+  border: 1px solid var(--rosa-medio);
+  border-radius: 999px;
+  background: transparent;
+  box-shadow: none;
+  font: 500 1.05rem/1.4 var(--fuente-titulos);
+  transition: background-color var(--transicion), border-color var(--transicion);
+}
+
+.pagina-inicio .tarjeta-ocasion:hover {
+  border-color: var(--vino);
+  background: var(--rosa-suave);
+}
+
+.pagina-inicio .llamado {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border: 1px solid var(--rosa-suave);
+  border-radius: 18px;
+  background: linear-gradient(135deg, var(--blanco), var(--rosa-suave));
+  text-align: left;
+}
+
+.pagina-inicio .llamado h2 {
+  margin: 0 0 0.35rem;
+  color: var(--vino-oscuro);
+}
+
+.pagina-inicio .llamado p {
+  margin: 0;
+  color: var(--texto);
+}
+
+.pagina-inicio .llamado .boton {
+  border-color: var(--vino);
+  background: var(--vino);
+  color: var(--blanco);
+}
+
+.pagina-inicio .llamado .boton:hover {
+  border-color: var(--vino-oscuro);
+  background: var(--vino-oscuro);
+}
+
+.pagina-inicio .hero .boton:focus-visible {
+  outline-color: var(--blanco);
+}
+
+@media (max-width: 767px) {
+  .pagina-inicio .hero__interior {
+    align-items: end;
+  }
+
+  .pagina-inicio .hero__interior::before {
+    background: linear-gradient(
+      0deg,
+      rgba(43, 14, 25, 0.97) 0%,
+      rgba(43, 14, 25, 0.85) 54%,
+      rgba(43, 14, 25, 0.12) 100%
+    );
+  }
+}
+
+/* Mosaico floral y dedicatoria */
+.destacadas,
+.dedicatoria {
+  display: grid;
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 3rem);
+}
+
+.mosaico-floral {
+  display: grid;
+  grid-template-columns: 1fr 1.55fr 1fr;
+  align-items: start;
+  gap: clamp(0.3rem, 1.4vw, 0.9rem);
+  padding-bottom: 1rem;
+}
+
+.mosaico-floral img {
+  width: 100%;
+  height: clamp(11rem, 29vw, 21rem);
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.mosaico-floral img:nth-child(2) {
+  transform: translateY(1rem);
+}
+
+.destacadas p,
+.dedicatoria p {
+  color: var(--texto-suave);
+}
+
+.dedicatoria {
+  gap: clamp(1.25rem, 6vw, 5rem);
+  padding-block: clamp(1.5rem, 4vw, 3rem);
+  border-block: 1px solid var(--rosa-suave);
+}
+
+.dedicatoria figure {
+  margin: 0;
+}
+
+.dedicatoria img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.dedicatoria figcaption {
+  margin-top: 0.75rem;
+  color: var(--texto);
+  font-family: var(--fuente-titulos);
+  font-style: italic;
+}
+
+@media (min-width: 768px) {
+  .destacadas {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  }
+
+  .dedicatoria {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
