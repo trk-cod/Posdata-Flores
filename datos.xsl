@@ -61,10 +61,9 @@
           </p>
           <p class="flor-tarjeta__precio"> RD$ <xsl:value-of select="format-number(precio, '#,##0')" />
           </p>
-          <a class="boton boton--pequeno">
-            <xsl:attribute name="href"> contact.html?flor= <xsl:value-of select="nombre" />
-            </xsl:attribute>
-    Pedir este ramo </a>
+          <a class="boton boton--pequeno" href="contact.html?flor={normalize-space(nombre)}">
+            Pedir este ramo
+          </a>
         </div>
       </article>
     </xsl:for-each>
