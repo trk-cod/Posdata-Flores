@@ -1,0 +1,15 @@
+<!ELEMENT floreria (flor+)>
+<!ELEMENT flor (nombre, significado, ocasion, color, precio, cuidado,
+descripcion, imagen)>
+<!ATTLIST flor
+id ID #REQUIRED
+disponible (si|no) "si">
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT significado (#PCDATA)>
+<!ELEMENT ocasion (#PCDATA)>
+<!ELEMENT color (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>
+<!ATTLIST precio moneda CDATA #FIXED "RD$">
+<!ELEMENT cuidado (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+<!ELEMENT imagen (#PCDATA)>
