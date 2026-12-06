@@ -1,97 +1,84 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE floreria SYSTEM "datos.dtd">
 <floreria>
-<flor id="f01" disponible="si">
-<nombre>Rosa roja</nombre>
-<significado>Amor y pasión</significado>
-<ocasion>amor</ocasion>
-<color>Rojo</color>
-<precio moneda="RD$">1200</precio>
-<cuidado>Cambia el agua cada dos días y corta 1 cm del tallo en diagonal.
-</cuidado>
-<descripcion>Docena de rosas rojas para decir te quiero sin palabras.
-</descripcion>
-<imagen>imagenes/rosa-roja.jpg</imagen>
-</flor>
-<flor id="f02" disponible="si">
-<nombre>Anturio</nombre>
-<significado>Deseo y hospitalidad</significado>
-<ocasion>amor</ocasion>
-<color>Rojo intenso</color>
-<precio moneda="RD$">950</precio>
-<cuidado>Luz indirecta y agua fresca; resiste hasta tres semanas.
-</cuidado>
-<descripcion>Una flor tropical y atrevida para una declaración con
-carácter.</descripcion>
-<imagen>imagenes/anturio.jpg</imagen>
-</flor>
-<flor id="f03" disponible="si">
-<nombre>Margarita</nombre>
-<significado>Inocencia y nuevos comienzos</significado>
-<ocasion>perdon</ocasion>
-<color>Blanco</color>
-<precio moneda="RD$">600</precio>
-<cuidado>Mantén en lugar fresco y cambia el agua a diario.</cuidado>
-<descripcion>Sencilla y sincera: ideal para empezar de nuevo después de
-una disculpa.</descripcion>
-<imagen>imagenes/margarita.jpg</imagen>
-</flor>
-<flor id="f04" disponible="si">
-<nombre>Orquídea blanca</nombre>
-<significado>Sinceridad y elegancia</significado>
-<ocasion>perdon</ocasion>
-<color>Blanco</color>
-<precio moneda="RD$">1500</precio>
-<cuidado>Riega poco y evita el sol directo.</cuidado>
-<descripcion>Una disculpa elegante que dura semanas en flor.
-</descripcion>
-<imagen>imagenes/orquidea-blanca.jpg</imagen>
-</flor>
-<flor id="f05" disponible="si">
-<nombre>Girasol</nombre>
-<significado>Alegría y lealtad</significado>
-<ocasion>cumpleanos</ocasion>
-<color>Amarillo</color>
-<precio moneda="RD$">850</precio>
-<cuidado>Agua abundante y un florero alto que sostenga el tallo.
-</cuidado>
-<descripcion>Un ramo de sol para iluminar el cumpleaños de alguien
-especial.</descripcion>
-<imagen>imagenes/girasol.jpg</imagen>
-</flor>
-<flor id="f06" disponible="si">
-<nombre>Gerbera</nombre>
-<significado>Amistad sincera</significado>
-<ocasion>amistad</ocasion>
-<color>Naranja</color>
-<precio moneda="RD$">700</precio>
-<cuidado>Poca agua en el florero (unos 5 cm) y tallos siempre limpios.
-</cuidado>
-<descripcion>Colores vivos para celebrar a esa amiga que siempre está.
-</descripcion>
-<imagen>imagenes/gerbera.jpg</imagen>
-</flor>
-<flor id="f07" disponible="si">
-<nombre>Clavel rosado</nombre>
-<significado>Gratitud</significado>
-<ocasion>gracias</ocasion>
-<color>Rosado</color>
-<precio moneda="RD$">650</precio>
-<cuidado>Quita las hojas que queden bajo el agua.</cuidado>
-<descripcion>El detalle perfecto para decir gracias a mamá, a un profe o
-a un amigo.</descripcion>
-<imagen>imagenes/clavel-rosado.jpg</imagen>
-</flor>
-<flor id="f08" disponible="si">
-<nombre>Buganvilia</nombre>
-<significado>Calidez y resistencia del Caribe</significado>
-<ocasion>gracias</ocasion>
-<color>Fucsia</color>
-<precio moneda="RD$">800</precio>
-<cuidado>Ramas frescas en agua; disfruta su color un par de días.
-</cuidado>
-<descripcion>Un abrazo de color fucsia, hecho con una flor que crece en
-nuestras calles.</descripcion>
-<imagen>imagenes/buganvilia.jpg</imagen>
-</flor>
+    <flor id="f01" disponible="si">
+        <nombre>Rosa roja</nombre>
+        <significado>Amor y pasión</significado>
+        <ocasion>amor</ocasion>
+        <color>Rojo</color>
+        <precio moneda="RD$">1200</precio>
+        <cuidado>Cambia el agua cada dos días y corta 1 cm del tallo en diagonal. </cuidado>
+        <descripcion>Docena de rosas rojas para decir te quiero sin palabras. </descripcion>
+        <imagen>imagenes/rosa-roja.jpg</imagen>
+    </flor>
+    <flor id="f02" disponible="si">
+        <nombre>Anturio</nombre>
+        <significado>Deseo y hospitalidad</significado>
+        <ocasion>amor</ocasion>
+        <color>Rojo intenso</color>
+        <precio moneda="RD$">950</precio>
+        <cuidado>Luz indirecta y agua fresca; resiste hasta tres semanas. </cuidado>
+        <descripcion>Una flor tropical y atrevida para una declaración con carácter.</descripcion>
+        <imagen>imagenes/anturio.jpg</imagen>
+    </flor>
+    <flor id="f03" disponible="si">
+        <nombre>Margarita</nombre>
+        <significado>Inocencia y nuevos comienzos</significado>
+        <ocasion>perdon</ocasion>
+        <color>Blanco</color>
+        <precio moneda="RD$">600</precio>
+        <cuidado>Mantén en lugar fresco y cambia el agua a diario.</cuidado>
+        <descripcion>Sencilla y sincera: ideal para empezar de nuevo después de una disculpa.</descripcion>
+        <imagen>imagenes/margarita.jpg</imagen>
+    </flor>
+    <flor id="f04" disponible="si">
+        <nombre>Orquídea blanca</nombre>
+        <significado>Sinceridad y elegancia</significado>
+        <ocasion>perdon</ocasion>
+        <color>Blanco</color>
+        <precio moneda="RD$">1500</precio>
+        <cuidado>Riega poco y evita el sol directo.</cuidado>
+        <descripcion>Una disculpa elegante que dura semanas en flor. </descripcion>
+        <imagen>imagenes/orquidea-blanca.jpg</imagen>
+    </flor>
+    <flor id="f05" disponible="si">
+        <nombre>Girasol</nombre>
+        <significado>Alegría y lealtad</significado>
+        <ocasion>cumpleanos</ocasion>
+        <color>Amarillo</color>
+        <precio moneda="RD$">850</precio>
+        <cuidado>Agua abundante y un florero alto que sostenga el tallo. </cuidado>
+        <descripcion>Un ramo de sol para iluminar el cumpleaños de alguien especial.</descripcion>
+        <imagen>imagenes/girasol.jpg</imagen>
+    </flor>
+    <flor id="f06" disponible="si">
+        <nombre>Gerbera</nombre>
+        <significado>Amistad sincera</significado>
+        <ocasion>amistad</ocasion>
+        <color>Naranja</color>
+        <precio moneda="RD$">700</precio>
+        <cuidado>Poca agua en el florero (unos 5 cm) y tallos siempre limpios. </cuidado>
+        <descripcion>Colores vivos para celebrar a esa amiga que siempre está. </descripcion>
+        <imagen>imagenes/gerbera.jpg</imagen>
+    </flor>
+    <flor id="f07" disponible="si">
+        <nombre>Clavel rosado</nombre>
+        <significado>Gratitud</significado>
+        <ocasion>gracias</ocasion>
+        <color>Rosado</color>
+        <precio moneda="RD$">650</precio>
+        <cuidado>Quita las hojas que queden bajo el agua.</cuidado>
+        <descripcion>El detalle perfecto para decir gracias a mamá, a un profe o a un amigo.</descripcion>
+        <imagen>imagenes/clavel-rosado.jpg</imagen>
+    </flor>
+    <flor id="f08" disponible="si">
+        <nombre>Buganvilia</nombre>
+        <significado>Calidez y resistencia del Caribe</significado>
+        <ocasion>gracias</ocasion>
+        <color>Fucsia</color>
+        <precio moneda="RD$">800</precio>
+        <cuidado>Ramas frescas en agua; disfruta su color un par de días. </cuidado>
+        <descripcion>Un abrazo de color fucsia, hecho con una flor que crece en nuestras calles.</descripcion>
+        <imagen>imagenes/buganvilia.jpg</imagen>
+    </flor>
 </floreria>

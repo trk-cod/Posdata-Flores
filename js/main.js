@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
     boton.addEventListener("click", () => {
       const abierto = menu.classList.toggle("menu--abierto");
       boton.setAttribute("aria-expanded", String(abierto));
-      boton.setAttribute("aria-label", abierto ? "Cerrar menú" : "Abrirmenú");
+      boton.setAttribute("aria-label", abierto ? "Cerrar menú" : "Abrir menú");
     });
   }
   const anio = document.getElementById("anio");
