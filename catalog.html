@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Catálogo | Posdata, flores</title>
+    <meta
+      name="description"
+      content="Explora flores por ocasión y compara sus significados, precios y cuidados."
+    />
+    <link rel="icon" href="imagenes/favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&amp;family=Playfair+Display:wght@500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/estilos.css" />
+    <script src="js/main.js" defer></script>
+    <script src="js/catalogo.js" defer></script>
+  </head>
+
+  <body class="pagina-catalogo">
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+
+    <header class="cabecera">
+      <div class="contenedor cabecera__interior">
+        <a class="logo" href="index.html">
+          <img
+            src="imagenes/posdataflores2.png"
+            alt="Posdata, flores — Inicio"
+          />
+        </a>
+        <button
+          class="menu-boton"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+          aria-label="Abrir menú"
+        >
+          <span class="menu-boton__barras" aria-hidden="true"></span>
+        </button>
+        <nav aria-label="Navegación principal">
+          <ul id="menu-principal" class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Nosotros</a></li>
+            <li><a href="catalog.html" aria-current="page">Catálogo</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="catalogo-portada" aria-labelledby="titulo-catalogo">
+        <div class="contenedor catalogo-portada__interior">
+          <div>
+            <h1 id="titulo-catalogo">Elige la flor que habla por ti</h1>
+            <p>
+              Encuentra flores para celebrar, agradecer o decir "te quiero".
+            </p>
+          </div>
+          <a href="#titulo-tabla">Comparar flores ↓</a>
+        </div>
+      </section>
+
+      <section class="seccion" aria-labelledby="titulo-filtros">
+        <div class="contenedor">
+          <h2 id="titulo-filtros">Flores por ocasión</h2>
+          <div class="filtros" role="group" aria-labelledby="titulo-filtros">
+            <button
+              class="chip"
+              type="button"
+              data-ocasion="todas"
+              aria-pressed="true"
+              disabled
+            >
+              Todas
+            </button>
+            <button
+              class="chip"
+              type="button"
+              data-ocasion="amor"
+              aria-pressed="false"
+              disabled
+            >
+              Amor
+            </button>
+            <button
+              class="chip"
+              type="button"
+              data-ocasion="perdon"
+              aria-pressed="false"
+              disabled
+            >
+              Perdón
+            </button>
+            <button
+              class="chip"
+              type="button"
+              data-ocasion="cumpleanos"
+              aria-pressed="false"
+              disabled
+            >
+              Cumpleaños
+            </button>
+            <button
+              class="chip"
+              type="button"
+              data-ocasion="gracias"
+              aria-pressed="false"
+              disabled
+            >
+              Gracias
+            </button>
+            <button
+              class="chip"
+              type="button"
+              data-ocasion="amistad"
+              aria-pressed="false"
+              disabled
+            >
+              Amistad
+            </button>
+          </div>
+          <p id="estado-catalogo" class="estado" role="status"></p>
+          <div id="catalogo" class="catalogo-grid" aria-busy="true"></div>
+          <noscript
+            ><p>
+              Activa JavaScript para ver el catálogo o consulta
+              <a href="datos.xml">los datos de las flores</a>.
+            </p></noscript
+          >
+        </div>
+      </section>
+
+      <section class="seccion" aria-labelledby="titulo-tabla">
+        <div class="contenedor">
+          <h2 id="titulo-tabla">Compara las flores</h2>
+          <div
+            id="tabla-flores"
+            class="tabla-contenedor"
+            role="region"
+            aria-labelledby="titulo-tabla"
+            tabindex="0"
+            hidden
+          ></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <div class="contenedor pie__interior">
+        <section>
+          <h2 class="pie__titulo">Posdata, flores</h2>
+          <p>Que este abracadabra te llene el alma.</p>
+        </section>
+        <nav aria-label="Enlaces del pie de página">
+          <h2 class="pie__titulo">Explora</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Nosotros</a></li>
+            <li><a href="catalog.html">Catálogo</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </nav>
+          <section>
+          <h2 class="pie__titulo">Contacto</h2>
+          <a href="contact.html">Formulario de contacto</a>
+          <address>
+            Barahona, República Dominicana<br /><a
+              href="mailto:hola@posdataflores.com"
+              >hola@posdataflores.com</a>
+          </address>
+        </section>
+      </div>
+      <p class="pie__copy">
+        © <span id="anio">2026</span> Posdata, flores · Proyecto académico
+        UCATEBA
+      </p>
+    </footer>
+  </body>
+</html>

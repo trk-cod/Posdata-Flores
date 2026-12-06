@@ -750,3 +750,394 @@ ul {
     grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
   }
 }
+
+/* 10. CATÁLOGO */
+
+.pagina-catalogo .catalogo-portada {
+  padding-block: clamp(2rem, 5vw, 4rem);
+  border-bottom: 1px solid var(--rosa-suave);
+  background: var(--blanco);
+}
+
+.catalogo-portada__interior {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: end;
+  gap: 1rem 2rem;
+}
+
+.catalogo-portada h1 {
+  font-size: clamp(2.15rem, 5vw, 3.75rem);
+}
+
+.catalogo-portada p {
+  margin: 0;
+  color: var(--texto-suave);
+}
+
+.pagina-catalogo .filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block: 1rem;
+}
+
+.pagina-catalogo .chip {
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--rosa-medio);
+  border-radius: 999px;
+  background: var(--blanco);
+  color: var(--vino);
+  font: 600 0.95rem var(--fuente-texto);
+  cursor: pointer;
+}
+
+.pagina-catalogo .chip:hover {
+  background: var(--rosa-suave);
+}
+
+.pagina-catalogo .chip[aria-pressed="true"] {
+  background: var(--vino);
+  color: var(--blanco);
+  border-color: var(--vino);
+}
+
+.pagina-catalogo .chip:disabled {
+  cursor: wait;
+}
+
+.pagina-catalogo .estado {
+  color: var(--texto-suave);
+}
+
+.pagina-catalogo .catalogo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 235px), 1fr));
+  gap: clamp(1rem, 3vw, 1.5rem);
+}
+
+.pagina-catalogo .flor-tarjeta {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--rosa-suave);
+  border-radius: 12px;
+  background:
+    radial-gradient(
+      ellipse 96px 140px at 103% 102%,
+      rgba(193, 102, 131, 0.28),
+      transparent 92%
+    ),
+    radial-gradient(
+      ellipse 135px 52px at 87% 103%,
+      rgba(237, 175, 190, 0.48),
+      transparent 95%
+    ),
+    radial-gradient(
+      ellipse 65px 105px at 100% calc(100% - 66px),
+      rgba(246, 211, 218, 0.66),
+      transparent 95%
+    ),
+    var(--blanco);
+}
+
+.flor-tarjeta__foto {
+  position: relative;
+}
+
+.flor-tarjeta__foto img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.pagina-catalogo .insignia {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background: var(--vino-oscuro);
+  color: var(--blanco);
+  font-size: 0.8rem;
+}
+
+.flor-tarjeta__cuerpo {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1rem;
+  background: transparent;
+}
+
+.flor-tarjeta__cuerpo h3,
+.flor-tarjeta__cuerpo p {
+  margin: 0;
+}
+
+.flor-tarjeta__ocasion {
+  color: var(--vino);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.flor-tarjeta__significado {
+  color: var(--texto-suave);
+  font-style: italic;
+}
+
+.flor-tarjeta__cuerpo .flor-tarjeta__precio {
+  margin-top: auto;
+  padding-top: 0.65rem;
+  color: var(--vino-oscuro);
+  font-weight: 700;
+}
+
+.pagina-catalogo .boton--pequeno {
+  align-self: flex-start;
+  padding: 0.45rem 0.85rem;
+  color: var(--blanco);
+  font-size: 0.9rem;
+}
+
+/* 10. CATÁLOGO */
+
+.pagina-catalogo .catalogo-portada {
+  padding-block: clamp(2rem, 5vw, 4rem);
+  border-bottom: 1px solid var(--rosa-suave);
+  background: var(--blanco);
+}
+
+.catalogo-portada__interior {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: end;
+  gap: 1rem 2rem;
+}
+
+.catalogo-portada h1 {
+  font-size: clamp(2.15rem, 5vw, 3.75rem);
+}
+
+.catalogo-portada p {
+  margin: 0;
+  color: var(--texto-suave);
+}
+
+.pagina-catalogo .filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block: 1rem;
+}
+
+.pagina-catalogo .chip {
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--rosa-medio);
+  border-radius: 999px;
+  background: var(--blanco);
+  color: var(--vino);
+  font: 600 0.95rem var(--fuente-texto);
+  cursor: pointer;
+}
+
+.pagina-catalogo .chip:hover {
+  background: var(--rosa-suave);
+}
+
+.pagina-catalogo .chip[aria-pressed="true"] {
+  background: var(--vino);
+  color: var(--blanco);
+  border-color: var(--vino);
+}
+
+.pagina-catalogo .chip:disabled {
+  cursor: wait;
+}
+
+.pagina-catalogo .estado {
+  color: var(--texto-suave);
+}
+
+.pagina-catalogo .catalogo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 235px), 1fr));
+  gap: clamp(1rem, 3vw, 1.5rem);
+}
+
+.pagina-catalogo .flor-tarjeta {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--rosa-suave);
+  border-radius: 12px;
+  background:
+    radial-gradient(
+      ellipse 96px 140px at 103% 102%,
+      rgba(193, 102, 131, 0.28),
+      transparent 92%
+    ),
+    radial-gradient(
+      ellipse 135px 52px at 87% 103%,
+      rgba(237, 175, 190, 0.48),
+      transparent 95%
+    ),
+    radial-gradient(
+      ellipse 65px 105px at 100% calc(100% - 66px),
+      rgba(246, 211, 218, 0.66),
+      transparent 95%
+    ),
+    var(--blanco);
+}
+
+.flor-tarjeta__foto {
+  position: relative;
+}
+
+.flor-tarjeta__foto img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.pagina-catalogo .insignia {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background: var(--vino-oscuro);
+  color: var(--blanco);
+  font-size: 0.8rem;
+}
+
+.flor-tarjeta__cuerpo {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1rem;
+  background: transparent;
+}
+
+.flor-tarjeta__cuerpo h3,
+.flor-tarjeta__cuerpo p {
+  margin: 0;
+}
+
+.flor-tarjeta__ocasion {
+  color: var(--vino);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.flor-tarjeta__significado {
+  color: var(--texto-suave);
+  font-style: italic;
+}
+
+.flor-tarjeta__cuerpo .flor-tarjeta__precio {
+  margin-top: auto;
+  padding-top: 0.65rem;
+  color: var(--vino-oscuro);
+  font-weight: 700;
+}
+
+.pagina-catalogo .boton--pequeno {
+  align-self: flex-start;
+  padding: 0.45rem 0.85rem;
+  color: var(--blanco);
+  font-size: 0.9rem;
+}
+
+/* 11. TABLA COMPARATIVA */
+
+.pagina-catalogo #titulo-tabla {
+  scroll-margin-top: 7rem;
+}
+
+.pagina-catalogo .tabla-contenedor {
+  overflow-x: auto;
+  border: 1px solid var(--rosa-medio);
+  border-radius: 16px;
+  background: var(--blanco);
+  box-shadow: 0 8px 24px rgba(90, 24, 48, 0.07);
+}
+
+.pagina-catalogo .tabla-flores {
+  width: 100%;
+  min-width: 650px;
+  border-collapse: collapse;
+  color: var(--texto);
+}
+
+.pagina-catalogo .tabla-flores caption {
+  padding: 1rem 1.25rem;
+  background: var(--rosa-fondo);
+  color: var(--vino-oscuro);
+  font: 500 1.05rem var(--fuente-titulos);
+  text-align: left;
+}
+
+.pagina-catalogo .tabla-flores th,
+.pagina-catalogo .tabla-flores td {
+  padding: 0.9rem 1.25rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.pagina-catalogo .tabla-flores thead {
+  background: var(--vino-oscuro);
+  color: var(--blanco);
+}
+
+.pagina-catalogo .tabla-flores thead th {
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.pagina-catalogo .tabla-flores tbody tr + tr {
+  border-top: 1px solid var(--rosa-suave);
+}
+
+.pagina-catalogo .tabla-flores tbody tr:hover {
+  background: var(--rosa-fondo);
+}
+
+.pagina-catalogo .tabla-flores tbody th {
+  color: var(--vino-oscuro);
+  font: 700 1.05rem/1.4 var(--fuente-titulos);
+}
+
+.pagina-catalogo .tabla-flores tbody td:last-child {
+  color: var(--texto-suave);
+}
+
+.pagina-catalogo .tabla-flores .celda-precio {
+  color: var(--vino-oscuro);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.pagina-catalogo .tabla-flores thead th:nth-child(4) {
+  text-align: right;
+}
+
+.pagina-catalogo .tabla-flores tfoot {
+  border-top: 1px solid var(--rosa-medio);
+  background: var(--rosa-fondo);
+  color: var(--vino-oscuro);
+  font-weight: 700;
+}
+
+.pagina-catalogo .tabla-flores tfoot td {
+  text-align: right;
+}
