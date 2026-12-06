@@ -482,7 +482,9 @@ ul {
   background: transparent;
   box-shadow: none;
   font: 500 1.05rem/1.4 var(--fuente-titulos);
-  transition: background-color var(--transicion), border-color var(--transicion);
+  transition:
+    background-color var(--transicion),
+    border-color var(--transicion);
 }
 
 .pagina-inicio .tarjeta-ocasion:hover {
@@ -606,5 +608,145 @@ ul {
 
   .dedicatoria {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* 9. NOSOTROS */
+
+.pagina-nosotros .historia__interior,
+.pagina-nosotros .guia-floral {
+  display: grid;
+  gap: clamp(1.5rem, 5vw, 4rem);
+}
+
+.pagina-nosotros .historia__interior {
+  align-items: center;
+}
+
+.pagina-nosotros .historia__texto h1 {
+  max-width: 15ch;
+  font-size: clamp(2.25rem, 5vw, 4rem);
+}
+
+.pagina-nosotros .historia__texto p {
+  max-width: 47ch;
+}
+
+.pagina-nosotros .historia__entrada {
+  color: var(--vino-oscuro);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.pagina-nosotros .historia__foto {
+  margin: 0;
+}
+
+.pagina-nosotros .historia__foto img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.pagina-nosotros .valores {
+  border-block: 1px solid var(--rosa-suave);
+  background: var(--blanco);
+}
+
+.pagina-nosotros .valores__lista {
+  display: grid;
+  gap: 1.25rem 2rem;
+  margin: 1.5rem 0 0;
+}
+
+.pagina-nosotros .valores__lista > div {
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--rosa-medio);
+}
+
+.pagina-nosotros .valores__lista dt {
+  margin-bottom: 0.45rem;
+  color: var(--vino-oscuro);
+  font: 700 1.15rem var(--fuente-titulos);
+}
+
+.pagina-nosotros .valores__lista dd {
+  margin: 0;
+  color: var(--texto-suave);
+}
+
+.pagina-nosotros .lista-significados {
+  border-top: 1px solid var(--rosa-medio);
+}
+
+.pagina-nosotros .fila-significado {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(0.6rem, 2vw, 1rem);
+  padding: 0.75rem 0.35rem;
+  border-bottom: 1px solid var(--rosa-medio);
+  text-decoration: none;
+  transition: background-color var(--transicion);
+}
+
+.pagina-nosotros .fila-significado:hover {
+  background: var(--rosa-suave);
+}
+
+.pagina-nosotros .fila-significado img {
+  width: clamp(44px, 10vw, 64px);
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.pagina-nosotros .fila-significado h3,
+.pagina-nosotros .fila-significado p {
+  margin: 0;
+}
+
+.pagina-nosotros .fila-significado p {
+  color: var(--texto-suave);
+}
+
+.pagina-nosotros .nosotros__detalle {
+  display: grid;
+  align-items: start;
+  gap: 0.75rem clamp(1.5rem, 5vw, 4rem);
+}
+
+.pagina-nosotros .nosotros__detalle p:first-child {
+  margin-top: 0;
+}
+
+.pagina-nosotros .nosotros__cierre {
+  background: var(--rosa-suave);
+}
+
+.pagina-nosotros .nosotros__cierre .nosotros__detalle {
+  align-items: center;
+}
+
+.pagina-nosotros .nosotros__cierre .boton {
+  justify-self: start;
+  color: var(--blanco);
+}
+
+@media (min-width: 768px) {
+  .pagina-nosotros .historia__interior {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  }
+
+  .pagina-nosotros .valores__lista {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .pagina-nosotros .guia-floral,
+  .pagina-nosotros .nosotros__detalle {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
   }
 }

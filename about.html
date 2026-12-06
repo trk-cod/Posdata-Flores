@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nosotros | Posdata, flores</title>
+    <meta name="description" content="Conoce la historia de Posdata, flores y descubre qué dice cada flor." />
+    <link rel="icon" href="imagenes/favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&amp;family=Playfair+Display:wght@500;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/estilos.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+
+  <body class="pagina-nosotros">
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+
+    <header class="cabecera">
+      <div class="contenedor cabecera__interior">
+        <a class="logo" href="index.html">
+          <img src="imagenes/posdataflores2.png" alt="Posdata, flores — Inicio" />
+        </a>
+        <button class="menu-boton" type="button" aria-expanded="false"
+          aria-controls="menu-principal" aria-label="Abrir menú">
+          <span class="menu-boton__barras" aria-hidden="true"></span>
+        </button>
+        <nav aria-label="Navegación principal">
+          <ul id="menu-principal" class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html" aria-current="page">Nosotros</a></li>
+            <li><a href="catalog.html">Catálogo</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="seccion" aria-labelledby="titulo-nosotros">
+        <div class="contenedor historia__interior">
+          <div class="historia__texto">
+            <h1 id="titulo-nosotros">Una florería que cuenta historias</h1>
+            <p class="historia__entrada">Te ayudamos a elegir flores para agradecer, celebrar o decirle algo importante a alguien.</p>
+            <p>En el catálogo puedes explorar por ocasión y conocer el significado de cada flor. Cuando encuentres la tuya, una dedicatoria puede completar el mensaje.</p>
+          </div>
+          <figure class="historia__foto">
+            <img src="imagenes/nosotros.jpg"
+              alt="Flores, tijeras y papel kraft sobre una mesa de trabajo"
+              width="1400" height="933" fetchpriority="high" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="seccion" aria-labelledby="titulo-origen">
+        <div class="contenedor nosotros__detalle">
+          <h2 id="titulo-origen">Cómo empezó Posdata</h2>
+          <div>
+            <p>La idea nació de una pregunta: ¿qué flor elegirías para decir algo que te cuesta poner en palabras? De ahí salió el nombre. Una posdata es eso que agregas al final porque todavía te queda algo por decir.</p>
+            <p>El proyecto tomó forma en Diseño de Páginas Web I en UCATEBA. La idea se convirtió en un catálogo que puedes explorar por ocasiones como amor, perdón o amistad.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="seccion valores" aria-labelledby="titulo-valores">
+        <div class="contenedor">
+          <h2 id="titulo-valores">Lo que queremos hacer bien</h2>
+          <p>Nuestra misión es ayudarte a elegir un ramo con intención. Queremos ampliar la guía floral para que encuentres ideas de flores y dedicatorias para más ocasiones.</p>
+          <dl class="valores__lista">
+            <div>
+              <dt>Sinceridad</dt>
+              <dd>Mostramos el significado y el precio de cada flor en el catálogo para que puedas comparar antes de elegir.</dd>
+            </div>
+            <div>
+              <dt>Detalle</dt>
+              <dd>Te damos ideas de dedicatorias para que el mensaje del ramo suene a ti.</dd>
+            </div>
+            <div>
+              <dt>Cercanía</dt>
+              <dd>Si tienes dudas, puedes escribirnos desde el formulario de contacto y contarnos qué buscas.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="seccion" aria-labelledby="titulo-guia">
+        <div class="contenedor guia-floral">
+          <div>
+            <h2 id="titulo-guia">Lo que dice cada flor</h2>
+            <p class="seccion__intro">Tres ideas para cuando sabes lo que sientes y todavía estás buscando cómo decirlo.</p>
+          </div>
+          <ul class="lista-significados">
+            <li>
+              <a class="fila-significado" href="catalog.html?ocasion=amor">
+                <img src="imagenes/rosa-roja.jpg" alt="" width="64" height="64" loading="lazy" />
+                <div><h3>Rosa roja</h3><p>Para decir "te quiero".</p></div>
+                <span aria-hidden="true">→</span>
+              </a>
+            </li>
+            <li>
+              <a class="fila-significado" href="catalog.html?ocasion=perdon">
+                <img src="imagenes/margarita.jpg" alt="" width="64" height="64" loading="lazy" />
+                <div><h3>Margarita</h3><p>Para pedir perdón y empezar de nuevo.</p></div>
+                <span aria-hidden="true">→</span>
+              </a>
+            </li>
+            <li>
+              <a class="fila-significado" href="catalog.html?ocasion=cumpleanos">
+                <img src="imagenes/girasol.jpg" alt="" width="64" height="64" loading="lazy" />
+                <div><h3>Girasol</h3><p>Para alegrar un cumpleaños.</p></div>
+                <span aria-hidden="true">→</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="seccion" aria-labelledby="titulo-equipo">
+        <div class="contenedor nosotros__detalle">
+          <h2 id="titulo-equipo">Quién está detrás</h2>
+          <div>
+            <h3>Turka Damalys Urbáez Medina</h3>
+            <p>Estudio Ingeniería en Sistemas Computacionales en UCATEBA y me encargo del diseño y desarrollo de Posdata, flores. Quise que pudieras empezar por lo que quieres decir y encontrar una flor a partir de ahí.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="seccion nosotros__cierre" aria-labelledby="titulo-siguiente">
+        <div class="contenedor nosotros__detalle">
+          <div>
+            <h2 id="titulo-siguiente">¿Qué te gustaría decir?</h2>
+            <p>Elige una ocasión y encuentra una flor para ese mensaje.</p>
+          </div>
+          <a class="boton" href="catalog.html">Explorar el catálogo</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <div class="contenedor pie__interior">
+        <section>
+          <h2 class="pie__titulo">Posdata, flores</h2>
+          <p>Que este abracadabra te llene el alma.</p>
+        </section>
+        <nav aria-label="Enlaces del pie de página">
+          <h2 class="pie__titulo">Explora</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Nosotros</a></li>
+            <li><a href="catalog.html">Catálogo</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <section>
+          <h2 class="pie__titulo">Contacto</h2>
+          <a href="contact.html">Formulario de contacto</a>
+          <address>
+            Barahona, República Dominicana<br />
+            <a href="mailto:hola@posdataflores.com">hola@posdataflores.com</a>
+          </address>
+        </section>
+      </div>
+      <p class="pie__copy">
+        © <span id="anio">2026</span> Posdata, flores · Proyecto académico UCATEBA
+      </p>
+    </footer>
+  </body>
+</html>
