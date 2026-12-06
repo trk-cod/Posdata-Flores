@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Casa Pétalo | Flores que dicen lo que no sabes decir</title>
+    <meta
+      name="description"
+      content="Florería con ramos que tienen
+significado: amor, perdón, cumpleaños, gracias y amistad."
+    />
+    <link rel="icon" href="imagenes/favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?
+family=Nunito:wght@400;600&family=Playfair+Display:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/estilos.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+    <header class="cabecera">
+      <div class="contenedor cabecera__interior">
+        <a class="logo" href="index.html">Casa Pétalo</a>
+        <button
+          class="menu-boton"
+          type="button"
+          aria-expanded="false"
+          ariacontrols="menu-principal"
+          aria-label="Abrir menú"
+        >
+          <span class="menu-boton__barras"></span>
+        </button>
+        <nav aria-label="Navegación principal">
+          <ul id="menu-principal" class="menu">
+            <li><a href="index.html" aria-current="page">Inicio</a></li>
+            <li><a href="about.html">Nosotros</a></li>
+            <li><a href="catalog.html">Catálogo</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="contenido">
+      <section class="hero" aria-labelledby="titulo-hero">
+        <div class="contenedor hero__interior">
+          <div class="hero__texto">
+            <p class="etiqueta">Ramos con significado</p>
+            <h1 id="titulo-hero">Flores que dicen lo que no sabes decir</h1>
+            <p>
+              Cada flor cuenta algo distinto. Elige la que mejor hable por ti:
+              para pedir perdón, para agradecer o para decir te quiero.
+            </p>
+            <div class="hero__acciones">
+              <a class="boton" href="catalog.html">Ver catálogo</a>
+              <a class="boton boton--claro" href="contact.html"
+                >Hacer un pedido</a
+              >
+            </div>
+          </div>
+          <figure class="hero__foto">
+            <img
+              src="imagenes/hero-ramo.jpg"
+              alt="Ramo de flores de colores
+intensos sobre una mesa"
+              width="1400"
+              height="1050"
+            />
+            <figcaption class="chip-flotante chip-flotante--1">
+              Rosa roja · pasión
+            </figcaption>
+            <span class="chip-flotante chip-flotante--2" ariahidden="true"
+              >Fotos reales</span
+            >
+          </figure>
+        </div>
+      </section>
+      <section class="seccion" aria-labelledby="titulo-ocasiones">
+        <div class="contenedor">
+          <h2 id="titulo-ocasiones">¿Qué quieres decir hoy?</h2>
+          <p class="seccion__intro">
+            Elige una ocasión y te mostramos las flores que mejor la expresan.
+          </p>
+          <ul class="ocasiones__lista">
+            <li>
+              <a
+                class="tarjeta-ocasion"
+                href="catalog.html?
+ocasion=amor"
+                >Amor</a
+              >
+            </li>
+            <li>
+              <a
+                class="tarjeta-ocasion"
+                href="catalog.html?
+ocasion=perdon"
+                >Perdón</a
+              >
+            </li>
+            <li>
+              <a
+                class="tarjeta-ocasion"
+                href="catalog.html?
+ocasion=cumpleanos"
+                >Cumpleaños</a
+              >
+            </li>
+            <li>
+              <a
+                class="tarjeta-ocasion"
+                href="catalog.html?
+ocasion=gracias"
+                >Gracias</a
+              >
+            </li>
+            <li>
+              <a
+                class="tarjeta-ocasion"
+                href="catalog.html?
+ocasion=amistad"
+                >Amistad</a
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="seccion" aria-labelledby="titulo-porque">
+        <div class="contenedor">
+          <h2 id="titulo-porque">Por qué Casa Pétalo</h2>
+          <div class="tarjetas">
+            <article class="tarjeta">
+              <h3>Flores frescas</h3>
+              <p>Armamos cada ramo el mismo día de la entrega.</p>
+            </article>
+            <article class="tarjeta">
+              <h3>Un mensaje en cada flor</h3>
+              <p>
+                Todas las flores traen su significado para que acompañes el
+                regalo con palabras.
+              </p>
+            </article>
+            <article class="tarjeta">
+              <h3>Hecho a mano</h3>
+              <p>Ramos únicos, sin plantillas, con papel kraft y lazo.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <aside class="contenedor seccion" aria-label="Invitación a contactar">
+        <div class="llamado">
+          <h2>¿No sabes cuál elegir?</h2>
+          <p>Cuéntanos a quién va dirigido y te ayudamos a escoger.</p>
+          <a class="boton" href="contact.html">Escríbenos</a>
+        </div>
+      </aside>
+    </main>
+    <footer class="pie">
+      <div class="contenedor pie__interior">
+        <section>
+          <h2 class="pie__titulo">Casa Pétalo</h2>
+          <p>Flores que dicen lo que no sabes decir.</p>
+        </section>
+        <nav aria-label="Enlaces del pie de página">
+          <h2 class="pie__titulo">Explora</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Nosotros</a></li>
+            <li><a href="catalog.html">Catálogo</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <section>
+          <h2 class="pie__titulo">Visítanos</h2>
+          <address>
+            Tu ciudad, República Dominicana<br /><a
+              href="mailto:hola@casapetalo.example"
+              >hola@casapetalo.example</a
+            >
+          </address>
+        </section>
+      </div>
+      <p class="pie__copy">
+        © <span id="anio">2026</span> Casa Pétalo · Proyecto académico UCATEBA
+      </p>
+    </footer>
+  </body>
+</html>
