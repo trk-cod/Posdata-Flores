@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contacto | Posdata, flores</title>
+    <meta name="description" content="Elige un ramo y escribe tu dedicatoria en Posdata, flores." />
+    <link rel="icon" href="imagenes/favicon.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&amp;family=Playfair+Display:wght@500;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/estilos.css" />
+    <script src="js/main.js" defer></script>
+    <script src="js/contacto.js" defer></script>
+  </head>
+
+  <body class="pagina-contacto">
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+
+    <header class="cabecera">
+      <div class="contenedor cabecera__interior">
+        <a class="logo" href="index.html">
+          <img src="imagenes/posdataflores2.png" alt="Posdata, flores — Inicio" />
+        </a>
+        <button class="menu-boton" type="button" aria-expanded="false"
+          aria-controls="menu-principal" aria-label="Abrir menú">
+          <span class="menu-boton__barras" aria-hidden="true"></span>
+        </button>
+        <nav aria-label="Navegación principal">
+          <ul id="menu-principal" class="menu">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Nosotros</a></li>
+            <li><a href="catalog.html">Catálogo</a></li>
+            <li><a href="contact.html" aria-current="page">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" class="contenedor seccion contacto__interior">
+      <header class="contacto__entrada">
+        <h1>Cuéntanos qué quieres decir</h1>
+        <p>Elige un ramo y escribe las palabras que quieres que lleguen con él.</p>
+        <a href="catalog.html">Volver al catálogo</a>
+      </header>
+
+      <form id="formulario-contacto" class="formulario" novalidate>
+        <h2>Prepara tu pedido</h2>
+        <p>Formulario de demostración. Los datos se validan en esta página.</p>
+
+        <div class="contacto__campos">
+          <div class="campo">
+            <label for="nombre">Nombre completo</label>
+            <input id="nombre" name="nombre" autocomplete="name" required minlength="3" maxlength="60" aria-describedby="error-nombre" />
+            <p class="error" id="error-nombre" aria-live="polite"></p>
+          </div>
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" autocomplete="email" maxlength="254" required aria-describedby="error-correo" />
+            <p class="error" id="error-correo" aria-live="polite"></p>
+          </div>
+          <div class="campo">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" autocomplete="tel-national" inputmode="numeric" maxlength="12" required pattern="(?:809|829|849)[ \-]?[0-9]{3}[ \-]?[0-9]{4}" placeholder="809-555-1234" aria-describedby="ayuda-telefono error-telefono" />
+            <p class="contador" id="ayuda-telefono">10 dígitos. Puedes usar espacios o guiones.</p>
+            <p class="error" id="error-telefono" aria-live="polite"></p>
+          </div>
+          <div class="campo">
+            <label for="ramo">Ramo de interés</label>
+            <select id="ramo" name="ramo" required aria-describedby="error-ramo">
+              <option value="">Selecciona una opción</option>
+              <option>Rosa roja</option>
+              <option>Anturio</option>
+              <option>Margarita</option>
+              <option>Orquídea blanca</option>
+              <option>Girasol</option>
+              <option>Gerbera</option>
+              <option>Clavel rosado</option>
+              <option>Buganvilia</option>
+              <option>Quiero una recomendación</option>
+            </select>
+            <p class="error" id="error-ramo" aria-live="polite"></p>
+          </div>
+          <div class="campo">
+            <label for="fecha">Fecha de entrega</label>
+            <input type="date" id="fecha" name="fecha" required aria-describedby="error-fecha" />
+            <p class="error" id="error-fecha" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="mensaje">Mensaje para la tarjeta</label>
+          <textarea id="mensaje" name="mensaje" rows="4" required minlength="10" maxlength="300"
+            aria-describedby="contador-mensaje error-mensaje"></textarea>
+          <p class="contador" id="contador-mensaje">0 / 300</p>
+          <p class="error" id="error-mensaje" aria-live="polite"></p>
+        </div>
+
+        <div class="campo campo--check">
+          <label><input type="checkbox" id="acepto" name="acepto" required aria-describedby="error-acepto" />
+            Acepto que me contacten para confirmar mi pedido</label>
+          <p class="error" id="error-acepto" aria-live="polite"></p>
+        </div>
+
+        <button class="boton" type="submit">Validar pedido</button>
+        <p id="mensaje-exito" class="exito" role="status"></p>
+      </form>
+    </main>
+
+    <footer class="pie">
+      <div class="contenedor pie__interior">
+        <section>
+          <h2 class="pie__titulo">Posdata, flores</h2>
+          <p>Que este abracadabra te llene el alma.</p>
+        </section>
+        <nav aria-label="Enlaces del pie de página">
+          <h2 class="pie__titulo">Explora</h2>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="about.html">Nosotros</a></li>
+            <li><a href="catalog.html">Catálogo</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <section>
+          <h2 class="pie__titulo">Contacto</h2>
+          <a href="contact.html">Formulario de contacto</a>
+          <address>
+            Barahona, República Dominicana<br />
+            <a href="mailto:hola@posdataflores.com">hola@posdataflores.com</a>
+          </address>
+        </section>
+      </div>
+      <p class="pie__copy">
+        © <span id="anio">2026</span> Posdata, flores · Proyecto académico UCATEBA
+      </p>
+    </footer>
+  </body>
+</html>

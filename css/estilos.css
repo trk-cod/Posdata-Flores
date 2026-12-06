@@ -1141,3 +1141,97 @@ ul {
 .pagina-catalogo .tabla-flores tfoot td {
   text-align: right;
 }
+
+/* 12. CONTACTO */
+
+.pagina-contacto .contacto__interior {
+  display: grid;
+  align-items: start;
+  gap: clamp(1.5rem, 5vw, 4rem);
+}
+
+.pagina-contacto .contacto__entrada h1 {
+  max-width: 13ch;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+}
+
+.pagina-contacto .formulario {
+  min-width: 0;
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid var(--rosa-suave);
+  border-radius: var(--radio);
+  background: var(--blanco);
+}
+
+.pagina-contacto .formulario > p,
+.pagina-contacto .contador {
+  color: var(--texto-suave);
+}
+
+.pagina-contacto .contacto__campos {
+  display: grid;
+  gap: 0 1rem;
+}
+
+.pagina-contacto .campo {
+  min-width: 0;
+  margin-bottom: 1rem;
+}
+
+.pagina-contacto .campo label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+.pagina-contacto .campo :is(input:not([type="checkbox"]), select, textarea) {
+  width: 100%;
+  min-width: 0;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--rosa-medio);
+  border-radius: 8px;
+  background: var(--rosa-fondo);
+  color: var(--texto);
+  font: inherit;
+}
+
+.pagina-contacto textarea {
+  resize: vertical;
+}
+
+.pagina-contacto input[type="checkbox"] {
+  accent-color: var(--vino);
+}
+
+.pagina-contacto .formulario [aria-invalid="true"] {
+  border-color: var(--vino);
+}
+
+.pagina-contacto .error,
+.pagina-contacto .contador {
+  margin: 0.25rem 0 0;
+  font-size: 0.875rem;
+}
+
+.pagina-contacto .error {
+  color: var(--vino-oscuro);
+}
+
+.pagina-contacto .exito:not(:empty) {
+  padding: 0.75rem;
+  border-left: 3px solid var(--vino);
+  background: var(--rosa-fondo);
+  color: var(--vino-oscuro);
+}
+
+@media (min-width: 768px) {
+  .pagina-contacto .contacto__interior {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr);
+  }
+}
+
+@media (min-width: 960px) {
+  .pagina-contacto .contacto__campos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
